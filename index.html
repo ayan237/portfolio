@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayan Peerzade - Futuristic Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles-js"></div>
+    
+    <!-- Matrix Rain Effect -->
+    <canvas id="matrix-canvas"></canvas>
+    
+    <!-- Cursor Trail -->
+    <div class="cursor-trail"></div>
+    
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="glitch-text" data-text="INITIALIZING">INITIALIZING</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <div class="loading-percentage">0%</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home" class="glitch-text" data-text="AYAN.DEV">AYAN.DEV</a>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link">
+                    <span class="nav-text">HOME</span>
+                    <span class="nav-hover-effect"></span>
+                </a>
+                <a href="#about" class="nav-link">
+                    <span class="nav-text">ABOUT</span>
+                    <span class="nav-hover-effect"></span>
+                </a>
+                <a href="#skills" class="nav-link">
+                    <span class="nav-text">SKILLS</span>
+                    <span class="nav-hover-effect"></span>
+                </a>
+                <a href="#projects" class="nav-link">
+                    <span class="nav-text">PROJECTS</span>
+                    <span class="nav-hover-effect"></span>
+                </a>
+                <a href="#experience" class="nav-link">
+                    <span class="nav-text">EXPERIENCE</span>
+                    <span class="nav-hover-effect"></span>
+                </a>
+                <a href="#contact" class="nav-link">
+                    <span class="nav-text">CONTACT</span>
+                    <span class="nav-hover-effect"></span>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-animation"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="glitch-text" data-text="AYAN PEERZADE">AYAN PEERZADE</h1>
+                <h2 class="typewriter">MACHINE LEARNING ENGINEER</h2>
+                <p class="hero-description">6 months of experience in AI, data science, full-stack development, and e-commerce</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>VIEW PROJECTS</span>
+                        <div class="btn-particles"></div>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>CONNECT</span>
+                        <div class="btn-glow"></div>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-3d">
+                <div class="floating-cube">
+                    <div class="cube-face front"></div>
+                    <div class="cube-face back"></div>
+                    <div class="cube-face right"></div>
+                    <div class="cube-face left"></div>
+                    <div class="cube-face top"></div>
+                    <div class="cube-face bottom"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>    <!-- 
+About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01.</span>
+                <span class="title-text">ABOUT ME</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="reveal-text">I'm a passionate Machine Learning Engineer with 6 months of experience in AI, data science, and full-stack development. Completed Diploma in Artificial Intelligence and Machine Learning from KK Wagh Polytechnic, Nashik.</p>
+                    <p class="reveal-text">I specialize in developing and deploying ML models for real-world use cases, working with teams to optimize algorithms for peak performance. Open to opportunities that enable professional growth and real-world impact.</p>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="5">0</div>
+                            <div class="stat-label">PROJECTS</div>
+                            <div class="stat-glow"></div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="6">0</div>
+                            <div class="stat-label">MONTHS EXP</div>
+                            <div class="stat-glow"></div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="2">0</div>
+                            <div class="stat-label">HACKATHONS</div>
+                            <div class="stat-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="hologram-container">
+                        <div class="hologram-lines"></div>
+                        <div class="profile-image">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Ayan Pee
+                            <div class="image-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02.</span>
+                <span class="title-text">TECH ARSENAL</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-brain"></i>
+                        <h3>AI/ML</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>Python</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>TensorFlow</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>scikit-learn</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Pandas & NumPy</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>OpenCV</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Matplotlib</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>FRONTEND</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>JavaScript (ES6)</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>React</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Next.js</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>TypeScript</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>HTML & CSS</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3>BACKEND</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>Node.js & Express.js</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>MongoDB</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>MySQL</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>REST API Development</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>AWS (EC2, S3)</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-tools"></i>
+                        <h3>TOOLS & OTHERS</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span>Git & GitHub</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Shopify Development</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Photoshop & Canva</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Meta Ads</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Problem Solving</span>
+                            <div class="skill-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+   <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03.</span>
+                <span class="title-text">FEATURED PROJECTS</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Streetverse Clothing Brand">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                                <a href="https://github.com/ayan237" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">E-COMMERCE</div>
+                        <h3>Streetverse Clothing Brand</h3>
+                        <p>Founded and managed own streetwear brand with custom apparel graphics, product branding, and Meta Ads campaigns (discontinued due to market challenges)</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Branding</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Commercial Gym Website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                                <a href="https://github.com/ayan237" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">WEB DEV</div>
+                        <h3>Commercial Gym Website</h3>
+                        <p>Developed responsive website for a local gym with user engagement features and modern design</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Health and Fitness Tracking App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://kfitnesss.netlify.app/" class="project-link" target="_blank">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                                <a href="https://github.com/ayan237" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">AI/ML WEB APP</div>
+                        <h3>KFitness - AI Fitness Tracker</h3>
+                        <p>Comprehensive fitness web app with calorie prediction, exercise selection, diet prediction using machine learning algorithms</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>XGBoost</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" alt="ATM Optimization System">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                                <a href="https://github.com/ayan237" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">AI/ML</div>
+                        <h3>ATM Optimization System</h3>
+                        <p>Designed a predictive system for cash replenishment using supervised and unsupervised machine learning techniques</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Supervised ML</span>
+                            <span>Unsupervised ML</span>
+                            <span>Predictive Analytics</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="College Predictor">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-external-link-alt"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                                <a href="https://github.com/ayan237" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    <span class="link-glow"></span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-glow"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">AI/ML</div>
+                        <h3>College Predictor Tool</h3>
+                        <p>Built tool to predict eligible colleges using past year cutoff data extracted from PDFs with machine learning algorithms</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>PDF Processing</span>
+                            <span>Historical Data</span>
+                            <span>ML Prediction</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">04.</span>
+                <span class="title-text">EXPERIENCE</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2024 - PRESENT</div>
+                    <div class="timeline-content">
+                        <div class="job-category">AI/ML</div>
+                        <h3>Machine Learning Engineer Intern</h3>
+                        <h4>V Analytics, Nashik</h4>
+                        <p>Developing and deploying ML models for real-world use cases with focus on algorithm optimization.</p>
+                        <ul>
+                            <li>Developed and deployed ML models for real-world use cases</li>
+                            <li>Worked with teams to train, test, and optimize algorithms for performance</li>
+                            <li>Gained hands-on experience in machine learning pipeline development</li>
+                        </ul>
+                        <div class="timeline-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2022 - 2025</div>
+                    <div class="timeline-content">
+                        <div class="job-category">EDUCATION</div>
+                        <h3>Diploma in AI & Machine Learning</h3>
+                        <h4>KK Wagh Polytechnic, Nashik</h4>
+                        <p>Comprehensive program covering artificial intelligence, machine learning, and data science fundamentals.</p>
+                        <ul>
+                            <li>Specialized in AI/ML algorithms and implementation</li>
+                            <li>Completed multiple hands-on projects in machine learning</li>
+                            <li>Gained expertise in Python, data analysis, and model deployment</li>
+                        </ul>
+                        <div class="timeline-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2024</div>
+                    <div class="timeline-content">
+                        <div class="job-category">ACHIEVEMENTS</div>
+                        <h3>Hackathons & Certifications</h3>
+                        <h4>National Level Competitions</h4>
+                        <p>Active participation in competitive programming and hackathons with notable achievements.</p>
+                        <ul>
+                            <li>Participated in Innovera Hackathon (National Level)</li>
+                            <li>Secured 3rd place in HackOrbit Hackathon (National Level)</li>
+                            <li>AWS Academy Graduate Certificate - Cloud Foundations</li>
+                            <li>Git Completion Certificate - Version Control</li>
+                        </ul>
+                        <div class="timeline-glow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+   <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">05.</span>
+                <span class="title-text">GET IN TOUCH</span>
+                <div class="title-line"></div>
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="glitch-text" data-text="LET'S BUILD THE FUTURE">LET'S BUILD THE FUTURE</h3>
+                    <p>Ready to collaborate on cutting-edge projects? Let's create something extraordinary together.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <span>aayanpeerzade@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <span>+91 9307102827</span>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div class="icon-glow"></div>
+                            </div>
+                            <span>Nashik, Maharashtra</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                            <div class="social-glow"></div>
+                        </a>
+                        <a href="https://github.com/ayan237" class="social-link" target="_blank">
+                            <i class="fab fa-github"></i>
+                            <div class="social-glow"></div>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                            <div class="social-glow"></div>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                            <div class="social-glow"></div>
+                        </a>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="YOUR NAME" required>
+                        <div class="input-glow"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="YOUR EMAIL" required>
+                        <div class="input-glow"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="YOUR MESSAGE" rows="5" required></textarea>
+                        <div class="input-glow"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <span>SEND MESSAGE</span>
+                        <div class="btn-particles"></div>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Ayan Peerzade. Crafted with passion and code.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Privacy</a>
+                    <a href="#terms">Terms</a>
+                    <a href="#sitemap">Sitemap</a>
+                </div>
+            </div>
+            <div class="footer-glow"></div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
