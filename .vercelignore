@@ -1,0 +1,11 @@
+_old
+.agents
+.hallmark
+.claude
+linkedin
+resume-source
+*.docx
+Ayan Peerzade Resume*
+dist
+node_modules
+skills-lock.json
